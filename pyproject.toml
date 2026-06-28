@@ -1,0 +1,6 @@
+[project]
+name = "sqlite-backup-keeper"
+version = "0.1.0"
+description = "Copy a live SQLite database through the backup API and verify integrity."
+requires-python = ">=3.10"
+authors = [{ name = "Lukas Visser" }]
